@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+
+h1 {
+    font-family: 'Great Vibes', cursive; /* Fuente para títulos */
+}
+
+h2 {
+    font-family: 'Playfair Display', sans-serif; /* Fuente para subtítulos */
+}
+
+h3, button, a{
+    font-family: 'Montserrat'
+}
+
+p, span, div{
+    font-family: 'Lora', sans-serif; /* Fuente para párrafos */
+}
+
+
+@tailwind utilities;
